@@ -1,0 +1,197 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stoneford Street | Deal Risk Engine</title>
+<style>
+:root{--bg:#f1f5f6;--ink:#18343e;--muted:#607681;--line:#dce5e8;--green:#087866;--orange:#a66b24;--red:#a84035;--navy:#102f3d}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,sans-serif}button,input,select,textarea{font:inherit}button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:9px 13px;font-weight:650;cursor:pointer}button:hover{background:#e9f5f1}button.primary{background:var(--green);border-color:var(--green);color:white}button.danger{color:var(--red)}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #4ba98f;outline-offset:2px}.mast{background:var(--navy);color:white;padding:16px 26px}.mast .inner{max-width:1440px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{font-weight:750;font-size:16px}.brand small{display:block;font-weight:500;color:#b8d9d5}.shell{max-width:1480px;margin:auto;padding:24px 24px 40px}.heading,.split,.toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}.toolbar{justify-content:flex-start}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:-.8px}h2{font-size:18px;letter-spacing:-.2px}h3{font-size:14px}p.muted,small,.muted{color:var(--muted);font-size:12px}.heading{margin-bottom:15px}.notice{padding:10px 13px;background:#fff2dc;border-radius:8px;color:#85501a;margin-bottom:12px;font-size:13px}.notice:empty{display:none}.notice.error{background:#feece7;color:#952e28}.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px}.kpi span,.kpi small{display:block;font-size:12px;color:var(--muted)}.kpi strong{display:block;font-size:26px;letter-spacing:-.4px;font-variant-numeric:tabular-nums}.kpi:first-child strong{color:var(--red)}.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,.95fr);gap:16px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}.panelhead{padding:17px;border-bottom:1px solid var(--line)}.filters{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.filters label{flex:1;min-width:110px}label{display:block;color:var(--muted);font-size:12px;font-weight:650}input,select,textarea{display:block;width:100%;padding:8px 10px;margin-top:4px;border:1px solid #c6d5da;border-radius:7px;background:#fff;color:var(--ink)}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:12px}th{text-align:left;background:#f7f9fa;color:var(--muted);font-weight:650;white-space:nowrap}th,td{padding:12px 11px;border-bottom:1px solid #e7edef;vertical-align:middle}td small{display:block;overflow-wrap:anywhere}tr.selected{background:#e7f5f1;box-shadow:inset 3px 0 var(--green)}.deal{padding:0;border:0;background:none;text-align:left;color:var(--ink);font-weight:700;display:block}.deal:hover{text-decoration:underline;background:none}.tag{font-size:11px;font-weight:650;padding:4px 8px;border-radius:20px;white-space:nowrap;background:#edf1f3;color:#526872;display:inline-block}.High-attention,.High{background:#fce9e6;color:#9c392f}.Monitor,.Medium{background:#fff0dd;color:#8e5619}.Data-gaps,.Data-gap{background:#eaf0fb;color:#3e6091}.No-flagged-risk{background:#e0f3e9;color:#106b4c}.Closed{background:#e9ecef;color:#586975}.dealhead{padding:18px;background:var(--navy);color:white}.dealhead p{color:#bfd2d8;margin:4px 0 10px;font-size:12px}.dealhead h2{font-size:21px}.section{padding:16px 17px;border-bottom:1px solid var(--line)}.section:last-child{border-bottom:0}.section h3{margin-bottom:7px}.risk{padding:11px 0;border-bottom:1px solid #e9edef}.risk:last-child{border-bottom:0}.risk p{font-size:12px;margin:5px 0}.risk strong{font-size:13px}.risk .tag{margin-right:6px}.rolegrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0 14px}.rolecard{border:1px solid var(--line);border-radius:9px;padding:9px;min-width:0}.rolecard b{display:block;font-size:12px}.rolecard .missing{color:var(--orange);font-size:12px}.rolecard p{overflow-wrap:anywhere;font-size:12px}.rolecard small{display:block;overflow-wrap:anywhere;margin-top:3px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.wide{grid-column:1/-1}.contacts{padding-left:16px;font-size:12px;overflow-wrap:anywhere}.contacts li{margin:5px 0}.foot{color:var(--muted);font-size:12px;margin-top:15px}.empty{padding:25px;color:var(--muted)}.money{white-space:nowrap}.note{font-size:12px;background:#f2f6f6;border-radius:8px;padding:10px;margin-top:10px}.tiny{font-size:11px;padding:4px 7px}.file{display:none}@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr) minmax(330px,.8fr)}.tablewrap table{min-width:600px}}@media(max-width:900px){.layout{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}}@media(max-width:480px){.shell{padding:14px 10px}.mast{padding:14px 12px}h1{font-size:24px}.kpi strong{font-size:20px}.kpi{padding:11px}.formgrid,.rolegrid{grid-template-columns:1fr}}
+</style></head><body><header class="mast"><div class="inner"><div class="brand">Stoneford Street<small>Revenue toolkit</small></div><span>Enterprise Deal Risk Engine · v0.1</span></div></header>
+<main class="shell"><div class="heading"><div><h1>Deal risk workspace</h1><p class="muted" id="snapshot-meta"></p></div><div class="toolbar"><button id="import">Load Atomic CRM snapshot</button><input class="file" type="file" accept=".json,application/json" id="file"><button id="csv">Export risk CSV</button><button id="backup">Export review snapshot</button><button id="demo">Load fictional demo</button></div></div>
+<div class="notice" id="notice" role="status"></div><div class="kpis">
+<div class="kpi"><span>High-attention deals</span><strong id="k-high">—</strong><small id="k-high-desc"></small></div><div class="kpi"><span>Known value under review</span><strong id="k-risk">—</strong><small>High-attention open deals only</small></div><div class="kpi"><span>Known open pipeline</span><strong id="k-open-value">—</strong><small id="k-unknown"></small></div><div class="kpi"><span>Open deals with data gaps</span><strong id="k-gap">—</strong><small>Missing or invalid source data</small></div></div>
+<div class="layout"><section class="panel"><header class="panelhead"><div class="split"><h2>Opportunity risk queue</h2><span id="count" class="muted"></span></div><div class="filters"><label>Search<input id="search" placeholder="Deal, company or ID"></label><label>Review status<select id="filter"><option value="">All statuses</option><option>High attention</option><option>Monitor</option><option>Data gaps</option><option>No flagged risk</option><option>Closed</option></select></label><label>Owner<select id="owners"><option value="">All owners</option></select></label></div></header><div class="tablewrap"><table><thead><tr><th>Opportunity</th><th>Stage</th><th>Value</th><th>Attention</th><th>Close</th></tr></thead><tbody id="rows"></tbody></table></div><div class="section muted">Ranked by flag severity and count, not predicted win probability. Closed deals excluded from open pipeline totals.</div></section><aside class="panel" id="detail" aria-label="Opportunity detail"></aside></div>
+<p class="foot">Local, read-only companion. Role attestations are seller-entered and not independently verified. Notes indicate documentation, not customer engagement. No CRM writeback; export a review snapshot before closing. Use synthetic or authorised test data only.</p></main>
+<script>/* Enterprise Deal Risk Engine v0.1 — deterministic evidence rules. */
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.DealRisk=api;})(typeof globalThis==='object'?globalThis:this,()=>{
+'use strict';
+const roles=['Economic buyer','Champion','Technical evaluator','Procurement'];
+const defaults={open:['opportunity','proposal-sent','in-negociation','delayed'],late:['proposal-sent','in-negociation'],closed:['won','lost'],staleDays:21,roleExpiryDays:60,closeHorizonDays:14};
+const validDate=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
+const day=s=>{
+ if(typeof s!=='string')throw Error('Invalid date.');
+ if(validDate(s))return s;
+ if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(s)||!validDate(s.slice(0,10))||!Number.isFinite(Date.parse(s)))throw Error('Expected ISO date or timestamp with timezone.');
+ return new Date(s).toISOString().slice(0,10);
+};
+const age=(a,b)=>(Date.parse(a)-Date.parse(b))/86400000;
+const key=v=>{
+ if(typeof v==='number'&&Number.isSafeInteger(v)&&v>=0)return String(v);
+ if(typeof v==='string'&&v.trim()===v&&v.length>0&&v.length<=150&&!/[\u0000-\u001f]/.test(v))return v;
+ throw Error('Invalid CRM identifier.');
+};
+function txt(v,label,required=false,max=200){if(typeof v!=='string'||v.length>max||/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(v)||required&&!v.trim())throw Error('Invalid '+label+'.');return v.trim();}
+const optionalDate=v=>v==null||v===''?null:day(v);
+function amount(v){if(v==null)return null;if(typeof v!=='number'||!Number.isFinite(v)||v<0||v>1e9)throw Error('Invalid amount.');const n=Math.round(v*100);if(Math.abs(v-n/100)>1e-7)throw Error('Amount must have at most two decimal places.');return n;}
+function unique(rows,label,fn){if(!Array.isArray(rows)||rows.length>10000)throw Error('Invalid '+label+' list.');const m=new Map();for(const r of rows){if(!r||typeof r!=='object')throw Error('Invalid '+label+' row.');const clean=fn(r);if(m.has(clean.id))throw Error('Duplicate '+label+' ID '+clean.id);m.set(clean.id,clean);}return m;}
+function validate(raw){
+ if(!raw||raw.version!==1||!validDate(raw.asOf)||! /^[A-Z]{3}$/.test(raw.currency))throw Error('Expected snapshot version 1, YYYY-MM-DD asOf and ISO currency.');
+ if(raw.source!=null)txt(raw.source,'source description',true,500);
+ const companies=unique(raw.companies,'company',r=>({id:key(r.id),name:txt(r.name,'company name',true)}));
+ const contacts=unique(raw.contacts,'contact',r=>({id:key(r.id),company_id:r.company_id==null?null:key(r.company_id),name:txt([r.first_name??'',r.last_name??''].join(' '),'contact name',true),title:txt(r.title??'','title')}));
+ const deals=unique(raw.deals,'deal',r=>{
+  if(!Array.isArray(r.contact_ids)||r.contact_ids.length>500)throw Error('Invalid contact_ids.');
+  return {id:key(r.id),name:txt(r.name,'deal name',true),company_id:key(r.company_id),contact_ids:[...new Set(r.contact_ids.map(key))],stage:txt(r.stage,'stage',true),amount:amount(r.amount),created_at:day(r.created_at),updated_at:optionalDate(r.updated_at),expected_closing_date:optionalDate(r.expected_closing_date),archived_at:optionalDate(r.archived_at),sales_id:r.sales_id==null?'Unassigned':key(r.sales_id)};
+ });
+ const notes=unique(raw.deal_notes,'deal note',r=>({id:key(r.id),deal_id:key(r.deal_id),date:day(r.date)}));
+ for(const n of notes.values())if(!deals.has(n.deal_id))throw Error('Orphan deal note '+n.id);
+ const policy={...defaults,...(raw.policy??{})};
+ for(const k of ['open','closed','late'])if(!Array.isArray(policy[k])||!policy[k].every(v=>typeof v==='string'&&v.trim())||new Set(policy[k]).size!==policy[k].length)throw Error('Invalid stage policy.');
+ if(policy.open.some(v=>policy.closed.includes(v))||policy.late.some(v=>!policy.open.includes(v)))throw Error('Stage policy overlaps or late stage is not open.');
+ for(const k of ['staleDays','roleExpiryDays','closeHorizonDays'])if(!Number.isInteger(policy[k])||policy[k]<1||policy[k]>365)throw Error('Invalid threshold '+k);
+ return {asOf:raw.asOf,currency:raw.currency,companies,contacts,deals,notes,policy};
+}
+function validateEvidence(raw,data){
+ if(!Array.isArray(raw)||raw.length>10000)throw Error('Invalid evidence list.');
+ const seen=new Set();
+ return raw.map(r=>{
+  const deal_id=key(r.deal_id),contact_id=key(r.contact_id),role=txt(r.role,'role',true),ref=txt(r.ref,'evidence reference',true,500);
+  if(!roles.includes(role)||!validDate(r.confirmed_on))throw Error('Invalid role or confirmation date.');
+  const d=data.deals.get(deal_id),c=data.contacts.get(contact_id);
+  if(!d||!c||!d.contact_ids.includes(contact_id)||c.company_id!==d.company_id)throw Error('Evidence must refer to a linked contact from the same company.');
+  const id=JSON.stringify([deal_id,contact_id,role]);if(seen.has(id))throw Error('Duplicate role evidence.');seen.add(id);
+  return {deal_id,contact_id,role,ref,confirmed_on:r.confirmed_on};
+ });
+}
+function review(data,evidence=[]){
+ const verified=validateEvidence(evidence,data);
+ const results=[];
+ for(const d of data.deals.values()){
+  const p=data.policy,asOf=data.asOf,notes=[...data.notes.values()].filter(n=>n.deal_id===d.id),flags=[];
+  const flag=(code,severity,label,action,reference='')=>flags.push({code,severity,label,action,reference});
+  const company=data.companies.get(d.company_id);
+  const isClosed=p.closed.includes(d.stage)||!!d.archived_at&&d.archived_at<=asOf;
+  const isMapped=p.open.includes(d.stage)||p.closed.includes(d.stage);
+  const knownContacts=d.contact_ids.map(id=>data.contacts.get(id)).filter(c=>c&&c.company_id===d.company_id);
+  const roleEvidence=verified.filter(e=>e.deal_id===d.id);
+  const fresh=roleEvidence.filter(e=>e.confirmed_on<=asOf&&age(asOf,e.confirmed_on)<=p.roleExpiryDays);
+  const coverage=roles.map(role=>({role,contacts:fresh.filter(e=>e.role===role).map(e=>({id:e.contact_id,name:data.contacts.get(e.contact_id).name,ref:e.ref,confirmed_on:e.confirmed_on})),stale:roleEvidence.filter(e=>e.role===role&&!fresh.includes(e)).length}));
+  const validNotes=notes.filter(n=>n.date<=asOf&&n.date>=d.created_at).sort((a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id));
+  const last=validNotes[0]??null;
+  const daysSinceNote=last?age(asOf,last.date):null;
+  if(!isClosed){
+   if(!isMapped)flag('unmapped_stage','Data gap','Unmapped stage','Map the CRM stage before forecasting.',d.stage);
+   if(!company)flag('missing_company','Data gap','Company record unavailable','Check the company reference and permissions.',d.company_id);
+   if(d.created_at>asOf)flag('future_created','Data gap','Deal created after review date','Use a consistent point-in-time extract.',d.created_at);
+   if(d.archived_at&&d.archived_at>asOf)flag('future_archive','Data gap','Archive date after review date','Verify snapshot timing.',d.archived_at);
+   const orphan=d.contact_ids.filter(id=>!knownContacts.some(c=>c.id===id));
+   if(orphan.length)flag('contact_reference','Data gap','Contact references unavailable or cross-company','Resolve missing or incorrect relationship IDs.',orphan.join(', '));
+   if(d.amount===null)flag('amount_unknown','Data gap','Deal amount unknown','Confirm CRM opportunity value.');
+   if(d.sales_id==='Unassigned')flag('unassigned','Data gap','Owner not assigned','Assign an accountable AE.');
+   if(!knownContacts.length)flag('no_contacts','High','No valid linked stakeholders','Identify and link stakeholders.');
+   else if(knownContacts.length===1)flag('single_contact','High','Single-threaded relationship','Secure a second independent stakeholder.',knownContacts[0].id);
+   const uniqueVerified=new Set(fresh.map(e=>e.contact_id));
+   if(knownContacts.length>1&&uniqueVerified.size===1)flag('single_verified','High','Verified roles concentrated in one person','Validate additional stakeholders.',[...uniqueVerified][0]);
+   for(const c of coverage){
+    const required=c.role==='Champion'||c.role==='Economic buyer'||p.late.includes(d.stage)&&['Technical evaluator','Procurement'].includes(c.role);
+    if(required&&!c.contacts.length)flag('role_'+c.role.toLowerCase().replaceAll(' ','_'),p.late.includes(d.stage)?'High':'Medium',c.role+' unverified','Obtain an explicit role confirmation and evidence reference.',c.stale?'Stale or future evidence':'No fresh evidence');
+   }
+   if(!last)flag('no_note','Medium','No dated deal note available','Check extract completeness and record the latest verified deal activity.');
+   else if(daysSinceNote>p.staleDays)flag('stale_note','High','Deal notes are stale','Review progress with the AE; log actual customer activity.',last.id+' · '+last.date);
+   if(notes.some(n=>n.date>asOf||n.date<d.created_at))flag('invalid_note_time','Data gap','Notes outside snapshot period','Review inconsistent note timestamps.');
+   if(!d.expected_closing_date)flag('close_unknown','Medium','Forecast close missing','Confirm a realistic close date.');
+   else if(d.expected_closing_date<asOf)flag('close_overdue','High','Forecast close overdue','Reconfirm the close date and reason for slip.',d.expected_closing_date);
+   else if(p.late.includes(d.stage)&&age(d.expected_closing_date,asOf)<=p.closeHorizonDays&&coverage.some(c=>!c.contacts.length))flag('near_close_gap','High','Near-term close with unverified roles','Review decision and procurement path before committing forecast.',d.expected_closing_date);
+   if(d.stage==='delayed')flag('delayed','High','Deal explicitly delayed','Confirm blocker and recovery milestone.');
+  }
+  const high=flags.filter(f=>f.severity==='High').length,medium=flags.filter(f=>f.severity==='Medium').length,unknown=flags.filter(f=>f.severity==='Data gap').length;
+  const status=isClosed?'Closed':high?'High attention':medium?'Monitor':unknown?'Data gaps':'No flagged risk';
+  results.push({...d,company:company?.name??'Unknown company',status,flags,high,medium,unknown,coverage,contacts:knownContacts,daysSinceNote,lastNote:last,reviewOrder:high*100+medium*10+unknown});
+ }
+ return results.sort((a,b)=>b.reviewOrder-a.reviewOrder||a.name.localeCompare(b.name)||a.id.localeCompare(b.id));
+}
+function metrics(rows){const open=rows.filter(r=>r.status!=='Closed');return {open:open.length,high:open.filter(r=>r.high).length,monitor:open.filter(r=>r.status==='Monitor').length,dataGaps:open.filter(r=>r.unknown).length,knownValue:open.reduce((s,r)=>s+(r.amount??0),0),highValue:open.filter(r=>r.high).reduce((s,r)=>s+(r.amount??0),0),unknownAmount:open.filter(r=>r.amount===null).length};}
+function csv(rows,currency){const esc=v=>{let s=String(v??'');if(/^\s*[=+\-@]|^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};return [
+ ['deal_id','company','deal','stage','owner','currency','amount','status','high_flags','data_gaps','last_note','close_date','risk_detail'],
+ ...rows.map(r=>[r.id,r.company,r.name,r.stage,r.sales_id,currency,r.amount==null?'':(r.amount/100).toFixed(2),r.status,r.high,r.unknown,r.lastNote?.date??'',r.expected_closing_date??'',r.flags.map(f=>f.label+' — '+f.action).join(' | ')])
+ ].map(r=>r.map(esc).join(',')).join('\r\n');}
+return {roles,defaults,validDate,day,key,validate,validateEvidence,review,metrics,csv};
+});
+</script>
+<script type="application/json" id="demo-data">{"version": 1, "asOf": "2026-12-19", "currency": "AUD", "source": "Fictional Atomic CRM-shaped extract", "companies": [{"id": 1, "name": "Harbour Logistics"}, {"id": 2, "name": "Northbank Energy"}, {"id": 3, "name": "Wattle Health"}, {"id": 4, "name": "Summit Retail"}, {"id": 5, "name": "Meridian Systems"}, {"id": 6, "name": "Banksia Education"}, {"id": 7, "name": "Southern Transit"}, {"id": 8, "name": "Cobalt Manufacturing"}], "contacts": [{"id": 101, "company_id": 1, "first_name": "Alex", "last_name": "Chen", "title": "Operations director"}, {"id": 201, "company_id": 2, "first_name": "Alex", "last_name": "Chen", "title": "Operations director"}, {"id": 202, "company_id": 2, "first_name": "Priya", "last_name": "Shah", "title": "Finance director"}, {"id": 203, "company_id": 2, "first_name": "Jordan", "last_name": "Reed", "title": "IT manager"}, {"id": 301, "company_id": 3, "first_name": "Alex", "last_name": "Chen", "title": "Operations director"}, {"id": 302, "company_id": 3, "first_name": "Priya", "last_name": "Shah", "title": "Finance director"}, {"id": 401, "company_id": 4, "first_name": "Alex", "last_name": "Chen", "title": "Operations director"}, {"id": 402, "company_id": 4, "first_name": "Priya", "last_name": "Shah", "title": "Finance director"}, {"id": 403, "company_id": 4, "first_name": "Jordan", "last_name": "Reed", "title": "IT manager"}, {"id": 404, "company_id": 4, "first_name": "Taylor", "last_name": "Morgan", "title": "Procurement lead"}, {"id": 501, "company_id": 5, "first_name": "Alex", "last_name": "Chen", "title": "Operations director"}, {"id": 502, "company_id": 5, "first_name": "Priya", "last_name": "Shah", "title": "Finance director"}, {"id": 601, "company_id": 6, "first_name": "Alex", "last_name": "Chen", "title": "Operations director"}, {"id": 602, "company_id": 6, "first_name": "Priya", "last_name": "Shah", "title": "Finance director"}, {"id": 801, "company_id": 8, "first_name": "Alex", "last_name": "Chen", "title": "Operations director"}, {"id": 802, "company_id": 8, "first_name": "Priya", "last_name": "Shah", "title": "Finance director"}, {"id": 803, "company_id": 8, "first_name": "Jordan", "last_name": "Reed", "title": "IT manager"}, {"id": 804, "company_id": 8, "first_name": "Taylor", "last_name": "Morgan", "title": "Procurement lead"}], "deals": [{"id": 10, "name": "Freight analytics rollout", "company_id": 1, "contact_ids": [101], "stage": "in-negociation", "amount": 128000, "created_at": "2026-10-05T00:00:00Z", "updated_at": "2026-12-19T00:00:00Z", "expected_closing_date": "2026-12-22", "archived_at": null, "sales_id": 1}, {"id": 20, "name": "Asset monitoring programme", "company_id": 2, "contact_ids": [201, 202, 203], "stage": "proposal-sent", "amount": 96000, "created_at": "2026-10-05T00:00:00Z", "updated_at": "2026-12-19T00:00:00Z", "expected_closing_date": "2026-12-17", "archived_at": null, "sales_id": 2}, {"id": 30, "name": "Workflow discovery", "company_id": 3, "contact_ids": [301, 302], "stage": "opportunity", "amount": 48000, "created_at": "2026-10-05T00:00:00Z", "updated_at": "2026-12-19T00:00:00Z", "expected_closing_date": "2027-02-01", "archived_at": null, "sales_id": 1}, {"id": 40, "name": "Store optimisation", "company_id": 4, "contact_ids": [401, 402, 403, 404], "stage": "proposal-sent", "amount": 72000, "created_at": "2026-10-05T00:00:00Z", "updated_at": "2026-12-19T00:00:00Z", "expected_closing_date": "2027-01-25", "archived_at": null, "sales_id": 2}, {"id": 50, "name": "Service desk transformation", "company_id": 5, "contact_ids": [501, 502], "stage": "delayed", "amount": 154000, "created_at": "2026-10-05T00:00:00Z", "updated_at": "2026-12-19T00:00:00Z", "expected_closing_date": "2027-02-10", "archived_at": null, "sales_id": 1}, {"id": 60, "name": "Campus reporting", "company_id": 6, "contact_ids": [601, 602], "stage": "won", "amount": 35000, "created_at": "2026-10-05T00:00:00Z", "updated_at": "2026-12-19T00:00:00Z", "expected_closing_date": "2026-12-10", "archived_at": null, "sales_id": 2}, {"id": 70, "name": "Transit visibility", "company_id": 7, "contact_ids": [], "stage": "opportunity", "amount": null, "created_at": "2026-10-05T00:00:00Z", "updated_at": "2026-12-19T00:00:00Z", "expected_closing_date": null, "archived_at": null, "sales_id": 1}, {"id": 80, "name": "Factory performance platform", "company_id": 8, "contact_ids": [801, 802, 803, 804], "stage": "in-negociation", "amount": 115000, "created_at": "2026-10-05T00:00:00Z", "updated_at": "2026-12-19T00:00:00Z", "expected_closing_date": "2027-01-08", "archived_at": null, "sales_id": 2}], "deal_notes": [{"id": 1000, "deal_id": 10, "date": "2026-11-15T01:00:00Z"}, {"id": 2000, "deal_id": 20, "date": "2026-12-16T01:00:00Z"}, {"id": 3000, "deal_id": 30, "date": "2026-12-18T01:00:00Z"}, {"id": 4000, "deal_id": 40, "date": "2026-12-18T01:00:00Z"}, {"id": 5000, "deal_id": 50, "date": "2026-12-10T01:00:00Z"}, {"id": 6000, "deal_id": 60, "date": "2026-12-10T01:00:00Z"}, {"id": 8000, "deal_id": 80, "date": "2026-12-18T01:00:00Z"}], "evidence": [{"deal_id": 10, "contact_id": 101, "role": "Champion", "ref": "Fictional meeting 1-1 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 20, "contact_id": 201, "role": "Champion", "ref": "Fictional meeting 2-1 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 20, "contact_id": 202, "role": "Technical evaluator", "ref": "Fictional meeting 2-2 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 30, "contact_id": 301, "role": "Champion", "ref": "Fictional meeting 3-1 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 30, "contact_id": 302, "role": "Economic buyer", "ref": "Fictional meeting 3-2 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 40, "contact_id": 401, "role": "Champion", "ref": "Fictional meeting 4-1 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 40, "contact_id": 402, "role": "Economic buyer", "ref": "Fictional meeting 4-2 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 40, "contact_id": 403, "role": "Technical evaluator", "ref": "Fictional meeting 4-3 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 40, "contact_id": 404, "role": "Procurement", "ref": "Fictional meeting 4-4 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 50, "contact_id": 501, "role": "Champion", "ref": "Fictional meeting 5-1 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 50, "contact_id": 502, "role": "Economic buyer", "ref": "Fictional meeting 5-2 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 80, "contact_id": 801, "role": "Champion", "ref": "Fictional meeting 8-1 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 80, "contact_id": 802, "role": "Economic buyer", "ref": "Fictional meeting 8-2 · role confirmation", "confirmed_on": "2026-09-20"}, {"deal_id": 80, "contact_id": 803, "role": "Technical evaluator", "ref": "Fictional meeting 8-3 · role confirmation", "confirmed_on": "2026-12-12"}, {"deal_id": 80, "contact_id": 804, "role": "Procurement", "ref": "Fictional meeting 8-4 · role confirmation", "confirmed_on": "2026-12-12"}]}</script>
+<script>(()=>{
+'use strict';
+const E=DealRisk,$=id=>document.getElementById(id),demo=JSON.parse($('demo-data').textContent);
+let raw,data,evidence,results,selected=null,loadToken=0;
+const node=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n;};
+const group=(tag,cls,...items)=>{const n=node(tag,undefined,cls);n.append(...items);return n;};
+const badge=s=>node('span',s,'tag '+s.replaceAll(' ','-'));
+const button=(name,fn,cls='')=>{const b=node('button',name,cls);b.type='button';b.addEventListener('click',fn);return b;};
+const displayAmount=n=>n===null?'Unknown':new Intl.NumberFormat('en-AU',{style:'currency',currency:data.currency,maximumFractionDigits:2}).format(n/100);
+function notice(s,err=false){$('notice').textContent=s;$('notice').className='notice'+(err?' error':'');}
+function load(next){
+ const d=E.validate(next),ev=E.validateEvidence(next.evidence??[],d),r=E.review(d,ev);
+ // Commit state only after the entire snapshot validates.
+ raw=JSON.parse(JSON.stringify(next));data=d;evidence=ev;results=r;selected=results[0]?.id??null;
+ $('owners').replaceChildren(node('option','All owners'));$('owners').firstChild.value='';
+ [...new Set(results.map(x=>x.sales_id))].sort().forEach(s=>{const op=node('option',s);op.value=s;$('owners').append(op);});
+ $('owners').value='';$('search').value='';$('filter').value='';
+ $('snapshot-meta').textContent=data.asOf+' · '+data.currency+' · '+(next.source??'Local snapshot')+' · '+data.deals.size+' deals';
+ render();notice(next.source?.startsWith('Fictional')?'Fictional demonstration data. All organisations, people and evidence are synthetic.':'Imported snapshot — local analysis only. Validate completeness and evidence before decisions.');
+}
+function render(){results=E.review(data,evidence);const m=E.metrics(results);$('k-high').textContent=m.high;$('k-high-desc').textContent=m.open+' open opportunities';$('k-risk').textContent=displayAmount(m.highValue);$('k-open-value').textContent=displayAmount(m.knownValue);$('k-unknown').textContent=m.unknownAmount+' unvalued open deal(s) excluded';$('k-gap').textContent=m.dataGaps;renderTable();renderDetail();}
+function renderTable(){
+ const q=$('search').value.trim().toLowerCase(),f=$('filter').value,o=$('owners').value;
+ const filtered=results.filter(r=>(!q||[r.id,r.name,r.company,r.sales_id].some(s=>s.toLowerCase().includes(q)))&&(!f||r.status===f)&&(!o||o===r.sales_id));
+ $('count').textContent=filtered.length+' of '+results.length;$('rows').replaceChildren();
+ for(const r of filtered){
+  const b=button(r.name,()=>{selected=r.id;renderTable();renderDetail();},'deal');b.setAttribute('aria-pressed',String(r.id===selected));
+  const tr=group('tr',r.id===selected?'selected':'',group('td','',b,node('small',r.company+' · #'+r.id)),node('td',r.stage),node('td',displayAmount(r.amount),'money'),group('td','',badge(r.status),node('small',r.high+' high · '+r.unknown+' gaps')),node('td',r.expected_closing_date??'Unknown'));$('rows').append(tr);
+ }
+ if(!filtered.length){const td=node('td','No matching opportunities.','empty');td.colSpan=5;$('rows').append(group('tr','',td));}
+}
+function field(label,value,type='text',options=[]){
+ const l=node('label',label),input=node(type==='select'?'select':'input');
+ if(type==='select')for(const [val,name] of options){const o=node('option',name);o.value=val;input.append(o);}else input.type=type;
+ input.value=value;l.append(input);return {l,input};
+}
+function renderDetail(){
+ const d=results.find(r=>r.id===selected),panel=$('detail');panel.replaceChildren();
+ if(!d){panel.append(node('div','Select an opportunity.','empty'));return;}
+ panel.append(group('header','dealhead',node('h2',d.name),node('p',d.company+' · #'+d.id+' · Owner '+d.sales_id),badge(d.status)));
+ const summary=group('section','section',node('h3','Forecast and activity'),node('p','Close: '+(d.expected_closing_date??'Unknown')+' · '+displayAmount(d.amount)),node('p',d.lastNote?'Latest valid deal note: '+d.lastNote.date+' ('+d.daysSinceNote+' days ago)':'No dated deal note in this extract.','muted'),node('div','A note timestamp does not prove buyer contact or commitment.','note'));
+ panel.append(summary);
+ const flags=group('section','section',node('h3','Prioritised risk review'));
+ d.flags.forEach(f=>flags.append(group('div','risk',group('div','',badge(f.severity),node('strong',f.label)),node('p',f.action),node('small',f.reference))));
+ if(!d.flags.length)flags.append(node('p',d.status==='Closed'?'Closed opportunity — no active monitoring.':'No current flags under the selected rules. This is not assurance of deal success.','muted'));panel.append(flags);
+ const stakeholders=group('section','section',node('h3','Stakeholder coverage'),node('p',d.contacts.length+' linked contacts · verified roles require dated evidence.','muted'));
+ const grid=node('div',undefined,'rolegrid');
+ d.coverage.forEach(c=>{
+  const box=group('div','rolecard',node('b',c.role));
+  if(c.contacts.length)for(const v of c.contacts){box.append(node('p',v.name),node('small',v.ref+' · '+v.confirmed_on));}
+  else box.append(node('p','Unverified','missing'));
+  if(c.stale)box.append(node('small',c.stale+' stale or future assertion(s)'));
+  grid.append(box);
+ });
+ stakeholders.append(grid);
+ const roster=node('ul',undefined,'contacts');d.contacts.forEach(c=>roster.append(node('li',c.name+' — '+(c.title||'Title unknown'))));stakeholders.append(roster);
+ if(d.status!=='Closed'&&d.contacts.length){
+  const form=node('form'),fields=node('div',undefined,'formgrid');
+  const role=field('Role',E.roles[0],'select',E.roles.map(r=>[r,r])),contact=field('Linked contact',d.contacts[0].id,'select',d.contacts.map(c=>[c.id,c.name])),date=field('Confirmed date',data.asOf,'date'),ref=field('Evidence reference','','text');ref.input.required=true;ref.l.className='wide';
+  fields.append(role.l,contact.l,date.l,ref.l);const submit=node('button','Save role evidence','primary');submit.type='submit';form.append(fields,submit);
+  form.addEventListener('submit',ev=>{ev.preventDefault();try{
+   if(date.input.value>data.asOf)throw Error('Confirmation cannot be after the snapshot date.');
+   const row={deal_id:d.id,contact_id:contact.input.value,role:role.input.value,confirmed_on:date.input.value,ref:ref.input.value};
+   const next=evidence.filter(x=>!(x.deal_id===row.deal_id&&x.contact_id===row.contact_id&&x.role===row.role));next.push(row);evidence=E.validateEvidence(next,data);render();notice('Role evidence saved locally. Export a review snapshot to retain changes.');
+  }catch(e){notice(e.message,true);}});
+  stakeholders.append(node('h3','Record or replace role evidence'),form);
+ }
+ const old=evidence.filter(x=>x.deal_id===d.id);
+ if(old.length){const details=node('details');details.append(node('summary','Recorded assertions · '+old.length));old.forEach(e=>details.append(group('div','risk',node('p',e.role+' · '+e.contact_id+' · '+e.confirmed_on),node('p',e.ref),button('Remove assertion',()=>{if(!confirm('Remove this local assertion?'))return;evidence=evidence.filter(x=>x!==e);render();notice('Local assertion removed.');},'tiny danger'))));stakeholders.append(details);}
+ panel.append(stakeholders);
+}
+function download(name,value,type){const url=URL.createObjectURL(new Blob([value],{type})),a=node('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+$('search').addEventListener('input',renderTable);$('filter').addEventListener('input',renderTable);$('owners').addEventListener('input',renderTable);
+$('import').addEventListener('click',()=>{$('file').value='';$('file').click();});
+$('file').addEventListener('change',async()=>{const token=++loadToken,f=$('file').files[0];if(!f)return;try{if(f.size>12_000_000)throw Error('Snapshot exceeds 12 MB.');const parsed=JSON.parse(await f.text());if(token!==loadToken)return;if(!confirm('Replace the local review snapshot? Export current changes first if needed.'))return;load(parsed);}catch(err){if(token===loadToken)notice(err.message,true);}});
+$('demo').addEventListener('click',()=>{if(confirm('Replace current local review with the fictional demo?')){loadToken++;load(demo);}});
+$('csv').addEventListener('click',()=>download('deal-risk-review.csv',E.csv(results,data.currency),'text/csv;charset=utf-8'));
+$('backup').addEventListener('click',()=>download('deal-risk-snapshot.json',JSON.stringify({...raw,evidence},null,2),'application/json'));
+load(demo);
+})();
+</script></body></html>

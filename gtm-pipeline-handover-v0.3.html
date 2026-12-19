@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Stoneford Street | Deal Handover</title>
+<style>
+:root{--ink:#172c35;--muted:#647783;--line:#dbe3e6;--bg:#f2f5f6;--white:#fff;--green:#087969;--dark:#112c36;--warning:#9c5815;--red:#a53c35;--radius:13px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.48 system-ui,-apple-system,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;white-space:normal;color:var(--ink);border:1px solid var(--line);background:white;border-radius:8px;padding:9px 13px;font-weight:650}button:hover{background:#e7f4f1;border-color:#8abcb0}button:disabled{opacity:.48;cursor:not-allowed}button.primary{background:var(--green);color:white;border-color:var(--green)}button.primary:hover{background:#07594e}button.danger{color:var(--red)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #50b9a7;outline-offset:2px}input,select,textarea{width:100%;background:white;color:var(--ink);border:1px solid #cbd6dc;border-radius:8px;padding:9px 10px}textarea{min-height:90px;resize:vertical}input[type=checkbox]{width:auto}label{display:block;font-size:12px;font-weight:650;color:var(--muted)}label input,label select,label textarea{margin-top:5px;display:block;font-weight:400}h1,h2,h3,p{margin:0}h1{font-size:29px;letter-spacing:-.8px}h2{font-size:18px;letter-spacing:-.3px}h3{font-size:14px}small,.muted{color:var(--muted);font-size:12px}.shell{max-width:1500px;margin:auto;padding:25px 28px 50px}.masthead{background:var(--dark);color:white;padding:17px 28px}.masthead .bar{max-width:1444px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-size:14px;font-weight:700;letter-spacing:.2px}.mark{font-size:19px;border:1px solid #769c9e;border-radius:9px;padding:4px 8px;background:#214551}.masthead small{color:#c3d7d9}.toolbar,.controls,.actions,.split{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.split{justify-content:space-between}.heading{margin:1px 0 20px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.heading p{color:var(--muted);margin-top:3px}.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:16px}.kpi{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:15px 18px}.kpi span{display:block;font-size:12px;color:var(--muted);font-weight:600}.kpi strong{display:block;font-size:25px;font-weight:720;letter-spacing:-.6px;margin-top:4px;font-variant-numeric:tabular-nums}.kpi small{display:block;min-height:16px}.layout{display:grid;grid-template-columns:minmax(0,1.38fr) minmax(370px,1fr);gap:16px;align-items:start}.panel{border:1px solid var(--line);background:white;border-radius:var(--radius);overflow:hidden}.panelhead{padding:17px 18px;border-bottom:1px solid var(--line)}.panelhead h2{margin-bottom:4px}.controls{margin-top:12px;align-items:end}.controls label{flex:1;min-width:110px}.controls label:first-child{flex:1.6}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px}th{text-align:left;white-space:nowrap;font-weight:600;background:#f7f9fa;color:var(--muted);padding:10px 10px;border-bottom:1px solid var(--line)}td{vertical-align:middle;padding:13px 10px;border-bottom:1px solid #e8edef}tr:last-child td{border-bottom:0}tr.selected{background:#eaf6f3;box-shadow:inset 3px 0 var(--green)}tr:hover{background:#f4faf8}.dealbutton{text-align:left;border:0;background:transparent;padding:0;font-weight:700;border-radius:3px;display:block;color:var(--ink)}.dealbutton:hover{text-decoration:underline;background:transparent}.sub{display:block;color:var(--muted);margin-top:4px;font-size:11px;overflow-wrap:anywhere}.money{white-space:nowrap;font-variant-numeric:tabular-nums}.badge{display:inline-block;font-size:11px;font-weight:650;border-radius:100px;padding:4px 8px;white-space:nowrap;background:#edf1f4;color:#475e6b}.Ready,.Accepted{background:#dff3e9;color:#117247}.Awaiting-AE{background:#e4edff;color:#305b9b}.Blocked,.Returned,.Review-needed{background:#fff0df;color:#915310}.Closed{background:#e8eaf0;color:#596476}.panelbody{padding:17px 18px}.dealhead{background:var(--dark);color:white;padding:20px}.dealhead p{color:#bed1d5;margin-top:3px;font-size:12px}.dealhead h2{font-size:22px}.dealhead .badge{margin-top:12px}.section{padding:16px 18px;border-bottom:1px solid var(--line)}.section:last-child{border-bottom:none}.section h3{margin-bottom:8px}.section p{margin-bottom:8px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:12px 0}.wide{grid-column:1/-1}.callout{background:#f2f6f7;border-left:3px solid #748e9a;padding:10px 12px;border-radius:6px;font-size:12px;margin:8px 0}.callout.warn{background:#fff7ea;border-color:#d29b56}.callout.ok{background:#e6f4ee;border-color:var(--green)}.compact-list{padding-left:18px;margin:7px 0;font-size:12px}.compact-list li{margin:4px 0}.workflow{background:#f7faf9}.workflow textarea{min-height:64px}.workflow .actions{margin-top:10px}.timeline{list-style:none;padding:0;margin:0}.timeline li{border-left:2px solid #cbdedc;padding:0 0 12px 14px;margin-left:4px}.timeline li:last-child{padding-bottom:0}.timeline strong{font-size:12px}.timeline p{font-size:12px;color:var(--muted);margin:3px 0;overflow-wrap:anywhere}.notice{margin:0 0 12px;font-size:13px;padding:10px 14px;border-radius:8px;background:#e4f5ed;color:#145f47}.notice.error{background:#feece8;color:#8c352e}.notice:empty{display:none}.pagefoot{margin:18px 0;font-size:12px;color:var(--muted)}details>summary{cursor:pointer;font-weight:650}dialog{border:1px solid var(--line);border-radius:16px;padding:0;width:min(650px,calc(100% - 25px));max-height:90vh;overflow:auto;box-shadow:0 24px 80px #102f3b40;color:var(--ink)}dialog::backdrop{background:#112c36a0}dialog header{padding:18px 22px;border-bottom:1px solid var(--line)}dialog .dialogbody{padding:18px 22px}dialog footer{padding:14px 22px;border-top:1px solid var(--line);display:flex;justify-content:end;gap:9px;flex-wrap:wrap}.fileinput{margin:12px 0}.empty{padding:35px 18px;text-align:center;color:var(--muted)}.warningtext{color:var(--warning)}pre{font:12px/1.5 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f4f5;border-radius:8px;padding:12px;max-height:360px;overflow:auto}.tag{border:1px solid #769c9e;color:#d9e8e8;border-radius:20px;padding:4px 10px;font-size:11px}.noshow{display:none!important}@media(max-width:1200px){.layout{grid-template-columns:minmax(0,1fr) minmax(330px,.9fr)}.shell{padding:20px 16px}.kpi{padding:12px}.tablewrap{overflow:auto}table{min-width:620px}}@media(max-width:900px){.layout{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi strong{font-size:22px}.masthead{padding:14px 16px}.heading h1{font-size:25px}}@media(max-width:500px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.kpi:last-child{grid-column:1/-1}.formgrid{grid-template-columns:1fr}.shell{padding:16px 10px}.toolbar button{font-size:12px}.masthead .bar{align-items:flex-start;flex-wrap:wrap}.panelhead,.panelbody,.section{padding:14px}.kpi strong{font-size:19px}.controls label{min-width:100px}}
+</style></head>
+<body>
+<header class="masthead"><div class="bar"><div class="brand"><span class="mark" aria-hidden="true">S</span><div>Stoneford Street<br><small>Revenue toolkit</small></div></div><div class="toolbar"><span class="tag">Local workspace · v0.3</span><small id="storage-label">Checking browser storage</small></div></div></header>
+<main class="shell">
+<div class="heading"><div><h1>Deal handover workspace</h1><p>Review buyer commitments alongside your CRM pipeline.</p></div><div class="toolbar"><button id="import">Import CRM CSV</button><button id="export">Export review CSV</button><button id="backup">Backup workspace</button><button id="add" class="primary">+ Add opportunity</button></div></div>
+<div id="notice" class="notice" role="status" aria-live="polite"></div>
+<div class="kpis" aria-label="Pipeline overview">
+<div class="kpi"><span>Open pipeline · AUD</span><strong id="k-value">—</strong><small id="k-unknown"></small></div>
+<div class="kpi"><span>Open opportunities</span><strong id="k-open">—</strong><small>Excludes closed deals</small></div>
+<div class="kpi"><span>Ready for handover</span><strong id="k-ready">—</strong><small>Evidence gates passed</small></div>
+<div class="kpi"><span>Awaiting AE review</span><strong id="k-pending">—</strong><small>Submitted, not accepted</small></div>
+<div class="kpi"><span>Needs attention</span><strong id="k-attention">—</strong><small>Blocked, returned or stale</small></div>
+</div>
+<div class="layout">
+<section class="panel" aria-label="Opportunities">
+<header class="panelhead"><div class="split"><h2>Pipeline</h2><span class="muted" id="count"></span></div><div class="controls"><label>Search<input id="search" placeholder="Account, deal or CRM ID"></label><label>Stage<select id="stage-filter"><option value="">All stages</option></select></label><label>Receiving AE<select id="ae-filter"><option value="">All AEs</option></select></label><label>Handover<select id="status-filter"><option value="">All statuses</option><option>Ready</option><option>Blocked</option><option>Awaiting AE</option><option>Accepted</option><option>Returned</option><option>Review needed</option><option>Closed</option></select></label></div></header>
+<div class="tablewrap"><table><thead><tr><th>Opportunity / account</th><th>Stage</th><th>Value</th><th>Handover</th><th>Next step</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="panelbody split"><span class="muted" id="pipeline-summary"></span><div class="actions"><button id="pipeline-export">Export pipeline CSV</button><button id="template">Download CSV template</button></div></div>
+</section>
+<aside id="detail" class="panel" aria-label="Selected deal"><div class="empty">Select an opportunity to review its handover.</div></aside>
+</div>
+<div class="pagefoot split"><span>Use synthetic or authorised test data only. No live CRM connection, authentication or automatic qualification.</span><div class="actions"><button id="restore">Restore backup</button><button id="clean">Start empty workspace</button><button id="load-demo">Reload fictional demo</button></div></div>
+</main>
+<dialog id="record-dialog"><header><div class="split"><h2 id="record-title">Add opportunity</h2><button data-close="record-dialog" aria-label="Close dialog">Close</button></div><p class="muted">Pipeline metadata only. Buyer evidence is managed separately.</p></header><form id="record-form"><div class="dialogbody"><div id="record-fields" class="formgrid"></div><p id="record-error" class="warningtext" role="alert"></p></div><footer><button type="button" data-close="record-dialog">Cancel</button><button type="submit" class="primary">Save opportunity</button></footer></form></dialog>
+<dialog id="import-dialog"><header><h2>Import CRM extract</h2><p class="muted">Map your export to the provided template. Records are matched by CRM and opportunity ID, never by account name.</p></header><div class="dialogbody"><input id="csv-file" type="file" accept=".csv,text/csv" class="fileinput"><label>Or paste CSV<textarea id="csv-text" rows="8" spellcheck="false" placeholder="crm,externalId,account,name,stage,amountAUD,close,bdr,ae"></textarea></label><p class="callout">Only pipeline metadata is imported. Existing evidence is preserved; changed metadata can invalidate a prior review. Missing rows are never deleted.</p><p id="import-result" role="status"></p></div><footer><button data-close="import-dialog">Cancel</button><button id="preview-import">Preview import</button><button id="apply-import" class="primary" disabled>Apply import</button></footer></dialog>
+<dialog id="restore-dialog"><header><h2>Restore workspace backup</h2><p class="muted">Replaces the entire local workspace after validation. Export your current backup first.</p></header><div class="dialogbody"><input type="file" id="backup-file" accept=".json,application/json" class="fileinput"><p id="restore-result" role="status"></p></div><footer><button data-close="restore-dialog">Cancel</button><button id="apply-restore" class="primary" disabled>Replace workspace</button></footer></dialog>
+<script>
+function review(d, today) {
+  const missing = [], discovery = [];
+  const present = key => typeof d[key] === 'string' &&
+    !/^(?:unknown|none|tbd|n\/?a|not known|not confirmed|pending|[-? ]*)$/i.test(d[key].trim());
+  const valid = s => typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s) &&
+    Number.isFinite(Date.parse(s)) && new Date(s).toISOString().startsWith(s);
+  if (!valid(today)) throw Error('Invalid review date');
+  if (!present('name')) missing.push('Identify the opportunity.');
+  if (!present('pain')) missing.push('What problem did the buyer describe?');
+  if (!present('source')) missing.push('Add the problem evidence reference (call or email).');
+  if (!present('contact')) missing.push('Who confirmed the problem?');
+  if (!present('action') || !present('owner')) missing.push('Agree an action and name its owner.');
+  if (!valid(d.due)) missing.push('Set a valid next action date.');
+  else if (d.due < today) missing.push('Overdue action. Reconfirm the date with the buyer.');
+  if (d.agreed !== true) missing.push('Confirm that the buyer agreed to this exact next step, owner and date.');
+  if (!present('commitmentSource')) missing.push('Reference the buyer commitment (call timestamp or email ID).');
+  if (!valid(d.confirmedOn)) missing.push('Record the date the buyer confirmed the commitment.');
+  else if (d.confirmedOn > today) missing.push('Buyer confirmation cannot be dated in the future.');
+  else if (valid(d.due) && d.confirmedOn > d.due) missing.push('Confirmation is after the action due date.');
+  if (!present('impact')) discovery.push('How much time or money does this cost today?');
+  if (!present('buyer')) discovery.push('Who approves the budget?');
+  if (!present('process')) discovery.push('Which approvals are required before signature?');
+  const people = new Set(['contact','buyer','champion'].filter(present)
+    .map(k => d[k].trim().replace(/\s+/g,' ').toLowerCase()));
+  if (people.size < 2) discovery.push('Ask for an introduction to a second stakeholder.');
+  if (!present('champion')) discovery.push('Who will advocate internally when we leave the room?');
+  if (valid(d.close) && valid(d.due) && d.due > d.close)
+    discovery.push('Next action falls after forecast close. Revisit the forecast.');
+  return {missing, discovery, status: missing.length ? 'Return to BDR' : 'Ready for AE review', people: people.size};
+}
+if (typeof module !== 'undefined') module.exports = review;
+
+/* GTM Deal Handover v0.3 — local workflow engine */
+const Pipeline = (() => {
+  'use strict';
+  const check = typeof module !== 'undefined' ? require('./rules') : review;
+  const stages = ['Prospecting','Discovery','Evaluation','Proposal','Negotiation','Closed won','Closed lost'];
+  const phaseSet = ['Draft','Awaiting AE','Accepted','Returned','Review needed'];
+  const pkeys = ['crm','externalId','account','name','stage','amount','close','bdr','ae'];
+  const ekeys = ['pain','source','contact','action','owner','due','commitmentSource','confirmedOn','impact','buyer','champion','process'];
+  const commitmentKeys = ['contact','action','owner','due','commitmentSource','confirmedOn'];
+  const csvHeader = ['crm','externalId','account','name','stage','amountAUD','close','bdr','ae'];
+  const validDate = s => typeof s==='string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && Number.isFinite(Date.parse(s)) && new Date(s).toISOString().slice(0,10)===s;
+  const today = (date = new Date()) => new Date(date-date.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  const clone = v => JSON.parse(JSON.stringify(v));
+  const text = (v, field, required=false, max=2000) => {
+    if(typeof v!=='string') throw Error(field+' must be text.');
+    const s=v.trim();
+    if(required && (!s || /^(unknown|tbd|none|n\/?a|pending|[-? ]*)$/i.test(s))) throw Error(field+' is required.');
+    if(s.length>max || /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(s)) throw Error(field+' contains unsupported text.');
+    return s;
+  };
+  const dateText=(v,field)=>{ const s=text(v,field); if(s&&!validDate(s))throw Error(field+' must be YYYY-MM-DD.');return s; };
+  const amountCents = v => {
+    if(v==='') return null;
+    if(typeof v!=='string'||!/^\d{1,9}(\.\d{1,2})?$/.test(v))throw Error('Amount must be a non-negative AUD value with up to 2 decimals.');
+    const [whole,fraction='']=v.split('.');
+    return Number(whole)*100+Number(fraction.padEnd(2,'0'));
+  };
+  const amountText = n => n===null?'':(n/100).toFixed(2);
+  const keyOf=d=>JSON.stringify([d.crm,d.externalId]);
+  const closed=d=>d.stage.startsWith('Closed ');
+  function metadata(raw) {
+    const d={};
+    for(const k of pkeys){
+      if(k==='amount'){
+        if(raw.amount!==null && (!Number.isSafeInteger(raw.amount)||raw.amount<0||raw.amount>99999999999))throw Error('Invalid amount cents.');
+        d.amount=raw.amount;continue;
+      }
+      d[k]=k==='close'?dateText(raw[k],k):text(raw[k],k,['crm','externalId','account','name','stage'].includes(k),240);
+    }
+    d.crm=d.crm.toLowerCase();
+    if(!stages.includes(d.stage))throw Error('Unsupported stage: '+d.stage);
+    return d;
+  }
+  function evidence(raw={}) {
+    const e={};
+    for(const k of ekeys)e[k]=['due','confirmedOn'].includes(k)?dateText(raw[k]??'',k):text(raw[k]??'',k);
+    // A stored attestation is a strict boolean, not a truthy string.
+    e.agreed=raw.agreed===true;return e;
+  }
+  const timestamp=n=>new Date(n??Date.now()).toISOString();
+  const checkedTimestamp=s=>{if(typeof s!=='string'||timestamp(s)!==s)throw Error('Invalid audit timestamp.');return s;};
+  function event(d,type,detail,actor,now){d.audit.push({at:timestamp(now),actor:text(actor,'actor',true,240),type,detail:text(detail,'detail',true,3000)});}
+  function create(raw, now, actor='Local operator'){
+    const d={...metadata(raw),evidence:evidence(),phase:'Draft',submission:null,history:[],audit:[]};
+    event(d,'Created','Pipeline metadata added.',actor,now);return d;
+  }
+  const material = d=>JSON.stringify([...pkeys.map(k=>d[k]),...ekeys.map(k=>d.evidence[k]),d.evidence.agreed]);
+  const snapshot=d=>({...Object.fromEntries(pkeys.map(k=>[k,d[k]])),...clone(d.evidence)});
+  function invalidate(d,reason,actor,now) {
+    if(['Awaiting AE','Accepted'].includes(d.phase)){
+      d.phase='Review needed';event(d,'Review invalidated',reason,actor,now);
+    }
+  }
+  function updateMetadata(d,raw,now,actor='Local operator') {
+    const p=metadata(raw);
+    if(keyOf(p)!==keyOf(d))throw Error('CRM and external ID cannot change.');
+    if(pkeys.every(k=>p[k]===d[k]))return d;
+    const next=clone(d);
+    if(p.name!==d.name||p.account!==d.account)next.evidence.agreed=false;
+    Object.assign(next,p);
+    event(next,'Pipeline updated','Changed '+pkeys.filter(k=>p[k]!==d[k]).join(', ')+'.',actor,now);
+    invalidate(next,'Pipeline metadata changed after submission.',actor,now);
+    return next;
+  }
+  function updateEvidence(d,raw,now,actor='Local operator'){
+    const next=clone(d);
+    const e=evidence(raw);
+    const changed=ekeys.filter(k=>e[k]!==d.evidence[k]);
+    if(!changed.length)return d;
+    // Saving evidence cannot grant consent. Explicit attestation is a separate action.
+    e.agreed=d.evidence.agreed&&!commitmentKeys.some(k=>changed.includes(k));
+    next.evidence=e;
+    event(next,'Evidence updated','Changed '+changed.join(', ')+'.',actor,now);
+    invalidate(next,'Evidence changed after submission.',actor,now);
+    return next;
+  }
+  function attest(d,value,day,now,actor='Local operator'){
+    if(typeof value!=='boolean')throw Error('Confirmation must be boolean.');
+    if(closed(d))throw Error('Closed deals cannot be confirmed.');
+    if(value){
+      const e=d.evidence;
+      for(const k of commitmentKeys)text(e[k],k,true);
+      if(!validDate(day)||!validDate(e.due)||!validDate(e.confirmedOn)||e.confirmedOn>day||e.confirmedOn>e.due||e.due<day)throw Error('Commitment dates must be valid and current.');
+    }
+    if(d.evidence.agreed===value)return d;
+    const next=clone(d);next.evidence.agreed=value;
+    event(next,value?'Commitment attested':'Commitment withdrawn',value?'Operator attested the saved next step, owner, date and reference.':'Operator withdrew the attestation.',actor,now);
+    invalidate(next,'Buyer commitment attestation changed.',actor,now);
+    return next;
+  }
+  function readiness(d,day){
+    const result=check({...d.evidence,name:d.name,close:d.close},day);
+    if(!d.bdr||/^(unknown|none|tbd|n\/?a|pending)$/i.test(d.bdr))result.missing.push('Assign a BDR.');
+    if(!d.ae||/^(unknown|none|tbd|n\/?a|pending)$/i.test(d.ae))result.missing.push('Assign a receiving AE.');
+    result.status=result.missing.length?'Return to BDR':'Ready for AE review';
+    return result;
+  }
+  function status(d,day) {
+    if(closed(d))return 'Closed';
+    const r=readiness(d,day);
+    if(['Awaiting AE','Accepted'].includes(d.phase))return r.missing.length||!d.submission||d.submission.fingerprint!==material(d)?'Review needed':d.phase;
+    if(d.phase==='Review needed'||d.phase==='Returned')return d.phase;
+    return r.missing.length?'Blocked':'Ready';
+  }
+  function submit(d,day,now){
+    const state=status(d,day);
+    if(closed(d)||['Awaiting AE','Accepted'].includes(state))throw Error('This deal cannot be submitted in its current state.');
+    if(readiness(d,day).missing.length)throw Error('Resolve all handover blockers first.');
+    const next=clone(d);
+    next.phase='Awaiting AE';
+    if(next.submission)next.history.push(next.submission);
+    next.submission={at:timestamp(now),from:d.bdr,to:d.ae,fingerprint:material(d),record:snapshot(d),decision:null};
+    event(next,'Submitted','Immutable submitted snapshot captured for '+d.ae+'.',d.bdr,now);return next;
+  }
+  function decide(d,decision,reason,day,now){
+    if(d.phase!=='Awaiting AE'||status(d,day)!=='Awaiting AE')throw Error('Only a current, pending handover can be reviewed.');
+    if(!['Accepted','Returned'].includes(decision))throw Error('Unknown decision.');
+    const note=text(reason,'Decision note',true);
+    const next=clone(d);next.phase=decision;
+    next.submission.decision={at:timestamp(now),by:d.ae,result:decision,reason:note};
+    event(next,decision,note,d.ae,now);return next;
+  }
+  function csvParse(input){
+    if(typeof input!=='string'||input.length>2_000_000)throw Error('CSV must be text, maximum 2 MB.');
+    input=input.replace(/^\uFEFF/,'');
+    const rows=[];let row=[],field='',state='start';
+    const push=()=>{row.push(field);field='';state='start';};
+    const line=()=>{push();rows.push(row);row=[];};
+    for(let i=0;i<input.length;i++){
+      const c=input[i];
+      if(state==='quoted'){
+        if(c==='"'){if(input[i+1]==='"'){field+='"';i++;}else state='end';}
+        else field+=c;
+      }else if(c===',')push();
+      else if(c==='\n'||c==='\r'){if(c==='\r'&&input[i+1]==='\n')i++;line();}
+      else if(state==='end')throw Error('Unexpected character after quoted CSV value.');
+      else if(c==='"'){if(state!=='start')throw Error('Quote in unquoted CSV value.');state='quoted';}
+      else {field+=c;state='plain';}
+    }
+    if(state==='quoted')throw Error('Unclosed CSV quote.');
+    if(field||row.length||state==='end')line();
+    return rows.filter(r=>r.some(v=>v.trim()!==''));
+  }
+  function parseImport(input){
+    const [head,...rows]=csvParse(input);
+    if(!head||head.length!==csvHeader.length||csvHeader.some((k,i)=>head[i]!==k))throw Error('Use the exact template header and column order.');
+    if(rows.length>1000)throw Error('Maximum 1,000 rows per import.');
+    const seen=new Set();
+    return rows.map((r,i)=>{
+      if(r.length!==head.length)throw Error('Row '+(i+2)+': wrong number of columns.');
+      try {
+        const raw=Object.fromEntries(head.map((k,j)=>[k,r[j]]));
+        const d=metadata({...raw,amount:amountCents(raw.amountAUD)});
+        const key=keyOf(d);
+        if(seen.has(key))throw Error('Duplicate CRM opportunity ID within file.');
+        seen.add(key);return d;
+      }catch(err){throw Error('Row '+(i+2)+': '+err.message);}
+    });
+  }
+  function mergeImport(deals,raw,now){
+    const records=parseImport(raw);
+    const result=deals.slice(),pos=new Map(deals.map((d,i)=>[keyOf(d),i]));
+    const stats={added:0,updated:0,unchanged:0};
+    for(const p of records){
+      const i=pos.get(keyOf(p));
+      if(i===undefined){result.push(create(p,now,'CSV import'));stats.added++;}
+      else {const d=updateMetadata(result[i],p,now,'CSV import');if(d===result[i])stats.unchanged++;else stats.updated++;result[i]=d;}
+    }
+    return {deals:result,...stats};
+  }
+  // Prefix potential spreadsheet formulas; backup JSON retains unmodified values.
+  function csvCell(v){
+    let s=String(v??'');
+    if(/^\s*[=+\-@]|^[\t\r\n]/.test(s))s="'"+s;
+    return '"'+s.replaceAll('"','""')+'"';
+  }
+  const csv=(headers,rows)=>[headers,...rows].map(r=>r.map(csvCell).join(',')).join('\r\n');
+  function pipelineCSV(deals){
+    return csv(csvHeader,deals.map(d=>[d.crm,d.externalId,d.account,d.name,d.stage,amountText(d.amount),d.close,d.bdr,d.ae]));
+  }
+  function reportCSV(deals,day){
+    return csv([...csvHeader,'handoverStatus','blockers','buyerNextStep','nextStepDue','commitmentReference','submittedAt','reviewResult','reviewNote'],deals.map(d=>[
+      d.crm,d.externalId,d.account,d.name,d.stage,amountText(d.amount),d.close,d.bdr,d.ae,status(d,day),readiness(d,day).missing.join(' | '),d.evidence.action,d.evidence.due,d.evidence.commitmentSource,d.submission?.at||'',d.submission?.decision?.result||'',d.submission?.decision?.reason||'']));
+  }
+  function metrics(deals,day){
+    const open=deals.filter(d=>!closed(d));
+    return {open:open.length,value:open.reduce((s,d)=>s+(d.amount??0),0),unknown:open.filter(d=>d.amount===null).length,ready:open.filter(d=>status(d,day)==='Ready').length,pending:open.filter(d=>status(d,day)==='Awaiting AE').length,accepted:open.filter(d=>status(d,day)==='Accepted').length,attention:open.filter(d=>['Blocked','Returned','Review needed'].includes(status(d,day))).length};
+  }
+  function pack(deals){return JSON.stringify({version:3,deals},null,2);}
+  function unpack(raw){
+    if(typeof raw!=='string'||raw.length>10_000_000)throw Error('Backup must be under 10 MB.');
+    const x=JSON.parse(raw);
+    if(x?.version!==3||!Array.isArray(x.deals)||x.deals.length>5000)throw Error('Unsupported workspace format.');
+    const seen=new Set();
+    return x.deals.map(d=>{
+      const m=metadata(d),e=evidence(d.evidence);
+      if(!phaseSet.includes(d.phase)||!Array.isArray(d.history)||d.history.length>1000||!Array.isArray(d.audit)||typeof d.evidence?.agreed!=='boolean'||d.audit.length>10000)throw Error('Invalid workflow state.');
+      if(seen.has(keyOf(m)))throw Error('Duplicate opportunity in backup.');seen.add(keyOf(m));
+      const audit=d.audit.map(a=>({at:checkedTimestamp(a.at),actor:text(a.actor,'actor',true,240),type:text(a.type,'event',true,240),detail:text(a.detail,'detail',true,3000)}));
+      function validateSubmission(s){
+        if(s===null)return null;
+        const p=metadata(s.record), ev=evidence(s.record);
+        if(keyOf(p)!==keyOf(m)||!ev.agreed||typeof s.record.agreed!=='boolean')throw Error('Invalid submission record.');
+        const record={...p,...ev};
+        if(material({...p,evidence:ev})!==s.fingerprint)throw Error('Invalid submission fingerprint.');
+        if(s.from!==p.bdr||s.to!==p.ae)throw Error('Invalid submission roles.');
+        const dec=s.decision;
+        if(dec!==null&&(!['Accepted','Returned'].includes(dec.result)||dec.by!==s.to))throw Error('Invalid decision.');
+        return {at:checkedTimestamp(s.at),from:text(s.from,'submitted by',true,240),to:text(s.to,'submitted to',true,240),fingerprint:s.fingerprint,record,decision:dec===null?null:{at:checkedTimestamp(dec.at),by:dec.by,result:dec.result,reason:text(dec.reason,'reason',true)}};
+      }
+      const submission=validateSubmission(d.submission);
+      const history=d.history.map(s=>{const h=validateSubmission(s);if(!h)throw Error('Invalid history.');return h;});
+      if(d.phase!=='Draft'&&!submission)throw Error('Missing submission.');
+      if(d.phase==='Draft'&&submission)throw Error('Unexpected submission.');
+      if(d.phase==='Awaiting AE'&&submission.decision!==null)throw Error('Pending decision mismatch.');
+      if(['Accepted','Returned'].includes(d.phase)&&submission.decision?.result!==d.phase)throw Error('Decision mismatch.');
+      return {...m,evidence:e,phase:d.phase,submission,history,audit};
+    });
+  }
+  function seed(day=today()){
+    const offset=n=>{const d=new Date(day+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);};
+    const now=day+'T00:00:00Z';
+    const rows=[
+      ['OP-101','Harbour Logistics','Freight reconciliation','Discovery',4800000,30,'Sam Morgan','Priya Shah','ready'],
+      ['OP-102','Northbank Energy','Asset monitoring','Evaluation',9600000,45,'Sam Morgan','James Hill','pending'],
+      ['OP-103','Wattle Health','Workflow visibility','Prospecting',null,60,'Ellie Brown','Priya Shah','blocked'],
+      ['OP-104','Summit Retail','Store analytics','Proposal',7200000,21,'Ellie Brown','James Hill','returned'],
+      ['OP-105','Meridian Systems','Service desk renewal','Negotiation',12800000,15,'Sam Morgan','Priya Shah','accepted'],
+      ['OP-106','Banksia Education','Campus reporting','Closed won',3500000,-3,'Ellie Brown','James Hill','closed']
+    ];
+    return rows.map(([externalId,account,name,stage,amount,close,bdr,ae,kind],i)=>{
+      let d=create({crm:'demo-crm',externalId,account,name,stage,amount,close:offset(close),bdr,ae},now,'Demo seed');
+      if(kind==='blocked'||kind==='closed')return d;
+      d=updateEvidence(d,{pain:'Manual processes create delays and duplicate effort for '+account+'.',source:'Demo call '+(101+i)+' · 08:12',contact:['Alex Chen','Jordan Patel','Casey Reid','Taylor King','Morgan Lee'][i],action:'Review sample data with operations team',owner:bdr,due:offset(3+i),commitmentSource:'Demo email '+(201+i),confirmedOn:offset(-1),impact:i%2===0?'12 hours per week':'',buyer:i===4?'Finance director':'',champion:'',process:''},now);
+      d=attest(d,true,day,now);
+      if(kind!=='ready')d=submit(d,day,now);
+      if(kind==='returned')d=decide(d,'Returned','Please verify the stakeholder’s authority before scheduling discovery.',day,now);
+      if(kind==='accepted')d=decide(d,'Accepted','Evidence reviewed; proceed to discovery with operations.',day,now);
+      return d;
+    });
+  }
+  return {stages,pkeys,ekeys,commitmentKeys,csvHeader,keyOf,closed,today,amountCents,amountText,create,updateMetadata,updateEvidence,attest,readiness,status,submit,decide,parseImport,mergeImport,pipelineCSV,reportCSV,metrics,pack,unpack,seed};
+})();
+if(typeof module!=='undefined')module.exports=Pipeline;
+
+/* Browser adapter — no network calls or CRM credentials */
+(() => {
+  'use strict';
+  const P=Pipeline,$=id=>document.getElementById(id),key='stoneford-gtm-workspace-v3';
+  const clock=()=>P.today(), money=n=>new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD',maximumFractionDigits:2}).format(n/100);
+  let deals=[],selected=null,dirty=false,editing=null,preview=null,restore=null,storageOK=true;
+  function node(tag,txt,cls){const el=document.createElement(tag);if(txt!==undefined)el.textContent=txt;if(cls)el.className=cls;return el;}
+  function append(parent,...children){parent.append(...children);return parent;}
+  function banner(msg='',error=false){$('notice').textContent=msg;$('notice').className='notice'+(error?' error':'');}
+  function save(){try{localStorage.setItem(key,P.pack(deals));storageOK=true;}catch{storageOK=false;}$('storage-label').textContent=storageOK?'Saved in this browser':'Not persisted — export a backup';}
+  try{const raw=localStorage.getItem(key);deals=raw===null?P.seed(clock()):P.unpack(raw);if(raw===null)save();}
+  catch(err){deals=[];storageOK=false;banner('Stored workspace could not be read. It was not overwritten. Restore a valid backup or start a new workspace.',true);}
+  $('storage-label').textContent=storageOK?'Saved in this browser':'Not persisted — export a backup';
+  selected=deals[0]?P.keyOf(deals[0]):null;
+  function active(){return deals.find(d=>P.keyOf(d)===selected);}
+  function replace(d){deals=deals.map(x=>P.keyOf(x)===P.keyOf(d)?d:x);dirty=false;save();render();}
+  function guard(){return !dirty||window.confirm('Discard unsaved evidence edits?');}
+  function choose(id){if(!guard())return;dirty=false;selected=id;render();}
+  function button(label,fn,cls=''){const b=node('button',label,cls);b.type='button';b.addEventListener('click',fn);return b;}
+  function attempt(fn){try{fn();}catch(err){banner(err.message,true);}}
+  function badge(state){return node('span',state,'badge '+state.replaceAll(' ','-'));}
+  function list(items){const ul=node('ul',undefined,'compact-list');items.forEach(s=>ul.append(node('li',s)));return ul;}
+  function field(name,label,value,kind='text',wide=false,options=[]){
+    const l=node('label',label,wide?'wide':'');
+    let input=node(kind==='area'?'textarea':kind==='select'?'select':'input');
+    input.name=name;input.id='field-'+name;
+    if(kind==='select'){options.forEach(s=>{const opt=node('option',s);opt.value=s;input.append(opt);});}
+    else if(kind!=='area'){input.type=kind;input.autocomplete='off';}
+    input.value=value??'';l.append(input);return {label:l,input};
+  }
+  function download(name,text,type){const blob=new Blob([text],{type});const url=URL.createObjectURL(blob),a=node('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  function report(d){
+    const result=P.readiness(d,clock());
+    const header=['GTM Deal Handover · '+d.name, d.account+' · '+d.crm+'/'+d.externalId,'Review date: '+clock(),'Current status: '+P.status(d,clock()),'Seller-entered references — not independently verified.'];
+    return [...header,'','Pipeline metadata',...P.pkeys.map(k=>k+': '+(k==='amount'?(d.amount===null?'Unknown':money(d.amount)):d[k]||'Unknown')),'','Current buyer evidence',...P.ekeys.map(k=>k+': '+(d.evidence[k]||'Unknown')),'Attested: '+d.evidence.agreed,'','Blockers',...(result.missing.length?result.missing:['None']), '','Discovery questions',...result.discovery,'','Submission history (including current)',JSON.stringify([...d.history,...(d.submission?[d.submission]:[])],null,2),'','Audit trail (local, editable storage)',JSON.stringify(d.audit,null,2)].join('\n');
+  }
+  function renderTable(){
+    const day=clock(),m=P.metrics(deals,day);$('k-value').textContent=money(m.value);$('k-unknown').textContent=m.unknown+' unvalued open deal'+(m.unknown===1?'':'s')+' excluded';$('k-open').textContent=m.open;$('k-ready').textContent=m.ready;$('k-pending').textContent=m.pending;$('k-attention').textContent=m.attention;
+    const selectedAE=$('ae-filter').value;
+    const allAEs=[...new Set(deals.map(d=>d.ae).filter(Boolean))].sort();
+    const options=[node('option','All AEs')];options[0].value='';
+    allAEs.forEach(name=>{const item=node('option',name);item.value=name;options.push(item);});
+    $('ae-filter').replaceChildren(...options);$('ae-filter').value=allAEs.includes(selectedAE)?selectedAE:'';
+    const ae=$('ae-filter').value;
+    const q=$('search').value.trim().toLowerCase(),stage=$('stage-filter').value,status=$('status-filter').value;
+    const filtered=deals.filter(d=>(!q||[d.account,d.name,d.externalId,d.crm,d.bdr,d.ae].some(s=>s.toLowerCase().includes(q)))&&(!stage||d.stage===stage)&&(!ae||d.ae===ae)&&(!status||P.status(d,day)===status));
+    $('count').textContent=filtered.length+' of '+deals.length+' deals';$('rows').replaceChildren();
+    filtered.forEach(d=>{
+      const row=node('tr',undefined,P.keyOf(d)===selected?'selected':'');
+      const name=node('td'),open=button(d.name,()=>choose(P.keyOf(d)),'dealbutton');
+      open.setAttribute('aria-pressed',String(P.keyOf(d)===selected));append(name,open,node('span',d.account+' · '+d.externalId,'sub'));
+      const stageCell=node('td',d.stage);stageCell.append(node('span',d.ae?'AE: '+d.ae:'AE unassigned','sub'));
+      const value=node('td',d.amount===null?'—':money(d.amount),'money');
+      const state=node('td');state.append(badge(P.status(d,day)));
+      const due=node('td',d.evidence.due||'—',d.evidence.due&&d.evidence.due<day&&!P.closed(d)?'warningtext':'');
+      if(d.evidence.action)due.append(node('span',d.evidence.action,'sub'));
+      append(row,name,stageCell,value,state,due);$('rows').append(row);
+    });
+    if(!filtered.length){const row=node('tr'),td=node('td','No matching opportunities.','empty');td.colSpan=5;row.append(td);$('rows').append(row);}
+    $('pipeline-summary').textContent=m.accepted+' accepted open handover'+(m.accepted===1?'':'s')+' · '+m.open+' open deals';
+  }
+  function renderDetail(){
+    const panel=$('detail'),d=active();panel.replaceChildren();
+    if(!d){panel.append(node('div','Select an opportunity to review its handover.','empty'));return;}
+    const day=clock(),state=P.status(d,day),r=P.readiness(d,day);
+    const top=node('header',undefined,'dealhead'),head=node('div',undefined,'split'),titles=node('div');
+    append(titles,node('h2',d.name),node('p',d.account+' · '+d.crm+' / '+d.externalId));append(head,titles,button('Edit CRM fields',()=>{if(guard())openEditor(d); }));append(top,head,badge(state));
+    panel.append(top);
+    const info=node('section',undefined,'section'),pair=node('div',undefined,'split');
+    append(pair,node('span','BDR: '+(d.bdr||'Unassigned')),node('span','AE: '+(d.ae||'Unassigned')));append(info,pair,node('p','Forecast close: '+(d.close||'Unknown')+' · '+(d.amount===null?'Value unknown':money(d.amount)),'muted'));panel.append(info);
+    const wf=node('section',undefined,'section workflow');wf.append(node('h3','Handover review'));
+    if(P.closed(d))wf.append(node('div','Closed opportunity — no further handover decisions.','callout'));
+    else if(r.missing.length)append(wf,node('div',r.missing.length+' blocker'+(r.missing.length===1?'':'s')+' to resolve','callout warn'),list(r.missing));
+    else wf.append(node('div','Evidence gates passed. The receiving AE still verifies the references.','callout ok'));
+    if(d.submission){
+      const label=d.submission.decision?d.submission.decision.result+' by '+d.submission.decision.by+': '+d.submission.decision.reason:'Submitted to '+d.submission.to+' on '+d.submission.at.slice(0,10);
+      wf.append(node('p',label,'muted'));
+    }
+    const wfActions=node('div',undefined,'actions'),workflowButtons=[];
+    const needSaved=(label,fn,cls)=>{const b=button(label,()=>attempt(()=>{if(dirty)throw Error('Save evidence edits before changing workflow state.');fn();}),cls);workflowButtons.push(b);return b;};
+    if(!P.closed(d)&&r.missing.length===0&&!['Awaiting AE','Accepted'].includes(state)){
+      wfActions.append(needSaved('Submit to AE',()=>{replace(P.submit(active(),clock()));banner('Handover submitted.');},'primary'));
+    }
+    if(state==='Awaiting AE'){
+      const note=field('decision-note','AE review note (required)','','area',true);wf.append(note.label);
+      wfActions.append(needSaved('Accept',()=>{replace(P.decide(active(),'Accepted',note.input.value,clock()));banner('Handover accepted.');},'primary'));
+      wfActions.append(needSaved('Return to BDR',()=>{replace(P.decide(active(),'Returned',note.input.value,clock()));banner('Returned with review note.');},'danger'));
+      wf.append(node('p','Demonstration: review as the assigned AE. This is not authenticated identity.','muted'));
+    }
+    wfActions.append(button('Download handover',()=>{if(dirty){banner('Save evidence before exporting.',true);return;}download('handover-'+d.externalId.replace(/[^a-zA-Z0-9_-]/g,'_')+'.txt',report(active()),'text/plain');}));
+    wf.append(wfActions);panel.append(wf);
+    const editor=node('section',undefined,'section'),title=node('h3','Buyer evidence'),form=node('form'),grid=node('div',undefined,'formgrid');
+    append(editor,title,node('p','Keep the buyer problem and next commitment separate from the CRM stage.','muted'));
+    const labels={pain:'Buyer-stated problem',source:'Problem evidence reference',contact:'Buyer contact',action:'Next step',owner:'Next-step owner',due:'Next-step date',commitmentSource:'Commitment evidence reference',confirmedOn:'Buyer confirmed on',impact:'Measured impact',buyer:'Economic buyer',champion:'Internal champion',process:'Approval process'};
+    const fields={};
+    P.ekeys.forEach(k=>{const area=['pain','impact','process'].includes(k),kind=area?'area':['due','confirmedOn'].includes(k)?'date':'text';const f=field(k,labels[k],d.evidence[k],kind,area||k==='source'||k==='commitmentSource');fields[k]=f.input;grid.append(f.label);});
+    const attestation=node('div',d.evidence.agreed?'Buyer commitment attested for saved fields.':'Buyer commitment not attested.','callout '+(d.evidence.agreed?'ok':'warn'));
+    const buttons=node('div',undefined,'actions'),saveButton=node('button','Save evidence','primary');saveButton.type='submit';
+    const confirm=button(d.evidence.agreed?'Withdraw attestation':'Attest saved commitment',()=>attempt(()=>{if(dirty)throw Error('Save evidence first, then attest the exact commitment.');const current=active();replace(P.attest(current,!current.evidence.agreed,clock()));banner('Commitment attestation updated.');}));
+    confirm.disabled=P.closed(d);
+    append(buttons,saveButton,confirm);append(form,grid,attestation,buttons);
+    form.addEventListener('input',()=>{dirty=true;attestation.textContent='Unsaved changes — save evidence before reviewing or attesting.';attestation.className='callout warn';workflowButtons.forEach(b=>b.disabled=true);confirm.disabled=true;});
+    form.addEventListener('submit',ev=>{ev.preventDefault();attempt(()=>{const raw=Object.fromEntries(P.ekeys.map(k=>[k,fields[k].value]));replace(P.updateEvidence(active(),raw));banner('Evidence saved.');});});
+    editor.append(form);panel.append(editor);
+    const discovery=node('section',undefined,'section');append(discovery,node('h3','AE discovery questions'),r.discovery.length?list(r.discovery):node('p','No remaining discovery prompts under the current checklist.','muted'));panel.append(discovery);
+    const history=node('section',undefined,'section'),details=node('details'),summary=node('summary','Submitted snapshots · '+(d.history.length+(d.submission?1:0)));
+    details.append(summary);[...d.history,...(d.submission?[d.submission]:[])].slice().reverse().forEach(s=>{details.append(node('p',s.at+' · '+(s.decision?s.decision.result:'No decision'),'muted'),node('pre',JSON.stringify(s.record,null,2)));});history.append(details);panel.append(history);
+    const audit=node('section',undefined,'section'),aDetails=node('details'),aSummary=node('summary','Audit trail · '+d.audit.length+' events'),timeline=node('ol',undefined,'timeline');aDetails.append(aSummary);
+    d.audit.slice().reverse().forEach(e=>{const li=node('li');append(li,node('strong',e.type),node('p',e.actor+' · '+new Date(e.at).toLocaleString('en-AU')),node('p',e.detail));timeline.append(li);});aDetails.append(timeline);audit.append(aDetails);panel.append(audit);
+  }
+  function render(){renderTable();renderDetail();}
+  P.stages.forEach(s=>{const o=node('option',s);o.value=s;$('stage-filter').append(o);});
+  ['search','stage-filter','status-filter','ae-filter'].forEach(id=>$(id).addEventListener('input',renderTable));
+  const editorFields={};
+  function openEditor(d){
+    dirty=false;renderDetail();editing=d||null;$('record-title').textContent=d?'Edit opportunity':'Add opportunity';$('record-fields').replaceChildren();$('record-error').textContent='';
+    const labels={crm:'CRM / source system',externalId:'External opportunity ID',account:'Account name',name:'Opportunity name',stage:'Stage',amount:'Value (AUD)',close:'Forecast close',bdr:'BDR',ae:'Receiving AE'};
+    P.pkeys.forEach(k=>{
+      let val=d?d[k]:k==='crm'?'manual':k==='stage'?'Prospecting':'';
+      if(k==='amount'&&d)val=P.amountText(val);
+      const f=field('meta-'+k,labels[k],val,k==='stage'?'select':k==='close'?'date':'text',k==='name'||k==='account',P.stages);
+      if(d&&['crm','externalId'].includes(k))f.input.readOnly=true;
+      if(k==='amount')f.input.inputMode='decimal';
+      if(['crm','externalId','account','name'].includes(k))f.input.required=true;
+      editorFields[k]=f.input;$('record-fields').append(f.label);
+    });
+    $('record-dialog').showModal();
+  }
+  $('record-form').addEventListener('submit',ev=>{ev.preventDefault();try{
+    const raw=Object.fromEntries(P.pkeys.map(k=>[k,editorFields[k].value]));
+    raw.amount=P.amountCents(raw.amount.trim());
+    if(editing){const d=P.updateMetadata(active(),raw);replace(d);}
+    else {const d=P.create(raw);if(deals.some(x=>P.keyOf(x)===P.keyOf(d)))throw Error('This CRM opportunity ID already exists. Edit the existing opportunity.');deals.push(d);selected=P.keyOf(d);save();render();}
+    $('record-dialog').close();banner('Opportunity saved.');
+  }catch(err){$('record-error').textContent=err.message;}});
+  document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>$(b.dataset.close).close()));
+  $('add').addEventListener('click',()=>{if(guard())openEditor(null);});
+  $('export').addEventListener('click',()=>download('gtm-review.csv',P.reportCSV(deals,clock()),'text/csv;charset=utf-8'));
+  $('pipeline-export').addEventListener('click',()=>download('crm-pipeline.csv',P.pipelineCSV(deals),'text/csv;charset=utf-8'));
+  $('template').addEventListener('click',()=>download('crm-import-template.csv',P.csvHeader.join(',')+'\r\nexample-crm,EX-001,Example Account,Example Opportunity,Discovery,12500.00,'+clock()+',Example BDR,Example AE\r\n','text/csv;charset=utf-8'));
+  $('backup').addEventListener('click',()=>download('gtm-workspace-backup.json',P.pack(deals),'application/json'));
+  $('import').addEventListener('click',()=>{if(!guard())return;dirty=false;renderDetail();csvToken++;preview=null;$('csv-file').value='';$('csv-text').value='';$('import-result').textContent='';$('apply-import').disabled=true;$('import-dialog').showModal();});
+  const clearPreview=()=>{preview=null;$('apply-import').disabled=true;$('import-result').textContent='';};
+  $('csv-text').addEventListener('input',()=>{csvToken++;clearPreview();});
+  let csvToken=0;
+  $('csv-file').addEventListener('change',async()=>{const token=++csvToken;clearPreview();const file=$('csv-file').files[0];if(!file)return;if(file.size>2_000_000){$('import-result').textContent='File exceeds 2 MB.';return;}try{const s=await file.text();if(token===csvToken)$('csv-text').value=s;}catch{if(token===csvToken)$('import-result').textContent='Could not read CSV.';}});
+  $('preview-import').addEventListener('click',()=>{clearPreview();try{const raw=$('csv-text').value, p=P.mergeImport(deals,raw);preview=raw;$('import-result').textContent=p.added+' new · '+p.updated+' updated · '+p.unchanged+' unchanged.';$('apply-import').disabled=false;}catch(err){$('import-result').textContent=err.message;}});
+  $('apply-import').addEventListener('click',()=>{try{if(preview===null||preview!==$('csv-text').value)throw Error('Preview the current CSV first.');const p=P.mergeImport(deals,preview);deals=p.deals;selected=active()?selected:deals[0]?P.keyOf(deals[0]):null;dirty=false;save();render();$('import-dialog').close();banner('CRM import applied: '+p.added+' added, '+p.updated+' updated, '+p.unchanged+' unchanged.');}catch(err){$('import-result').textContent=err.message;}});
+  $('restore').addEventListener('click',()=>{if(!guard())return;dirty=false;renderDetail();restoreToken++;restore=null;$('backup-file').value='';$('restore-result').textContent='';$('apply-restore').disabled=true;$('restore-dialog').showModal();});
+  let restoreToken=0;
+  $('backup-file').addEventListener('change',async()=>{const token=++restoreToken;restore=null;$('apply-restore').disabled=true;const f=$('backup-file').files[0];if(!f)return;try{if(f.size>10_000_000)throw Error('Backup exceeds 10 MB.');const parsed=P.unpack(await f.text());if(token!==restoreToken)return;restore=parsed;$('restore-result').textContent=parsed.length+' valid opportunities. Apply to replace your current workspace.';$('apply-restore').disabled=false;}catch(err){if(token===restoreToken)$('restore-result').textContent=err.message;}});
+  $('apply-restore').addEventListener('click',()=>{if(restore===null)return;deals=restore;selected=deals[0]?P.keyOf(deals[0]):null;dirty=false;save();render();$('restore-dialog').close();banner('Workspace restored.');});
+  function reset(demo){if(!window.confirm('Replace this workspace? Export a backup first if needed.'))return;deals=demo?P.seed(clock()):[];selected=deals[0]?P.keyOf(deals[0]):null;dirty=false;save();render();banner(demo?'Fictional demo reloaded.':'Empty workspace created.');}
+  $('clean').addEventListener('click',()=>reset(false));$('load-demo').addEventListener('click',()=>reset(true));
+  window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+  render();
+})();
+
+</script></body></html>
